@@ -31,7 +31,5 @@ class AuthRepositoryImpl implements AuthRepository {
     }
 
     return user.toAuthUser();
-
   }
-
 }
